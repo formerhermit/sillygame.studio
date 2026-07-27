@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silly Game Studio</title>
+  <meta name="description" content="A small studio for small games. Made by one person, mostly on weekends.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#fffaf8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1d1926" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:title" content="Silly Game Studio">
+  <meta property="og:description" content="A small studio for small games. Made by one person, mostly on weekends.">
+  <meta property="og:url" content="https://sillygame.studio">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+</head>
+<body>
+
+  <header class="hero">
+    <span class="hero__bubble" aria-hidden="true"></span>
+    <span class="hero__bubble" aria-hidden="true"></span>
+    <span class="hero__bubble" aria-hidden="true"></span>
+    <span class="hero__bubble" aria-hidden="true"></span>
+
+    <!-- Each letter is its own span so it can bounce independently on
+         hover. Keep them on one line — whitespace between inline-block
+         spans would add real gaps between the letters. -->
+    <a class="wordmark" href="/" aria-label="Silly Game Studio, home">
+      <span aria-hidden="true">S</span><span aria-hidden="true">i</span><span aria-hidden="true">l</span><span aria-hidden="true">l</span><span aria-hidden="true">y</span><span aria-hidden="true">G</span><span aria-hidden="true">a</span><span aria-hidden="true">m</span><span aria-hidden="true">e</span><span class="wordmark__suffix" aria-hidden="true">.studio</span>
+    </a>
+    <p class="tagline">A small studio for small games.<br>Made by one person, mostly on weekends.</p>
+  </header>
+
+  <main>
+    <h2 class="section-heading">The games</h2>
+
+    <!--
+      TO ADD A GAME: copy one <li> block below and change the hue class,
+      the thumbnail, the href, the emoji, the title and the blurb.
+      Hue classes: card--pink, card--peach, card--butter, card--mint,
+      card--sky, card--lilac. Set the colour with the class, never with an
+      inline style — inline styles break the dark-mode colour swap.
+
+      Thumbnails are cropped to 16:10, so a normal wide screenshot drops
+      straight in: save it to assets/games/ and change the src. The alt is
+      empty on purpose — the title and blurb next to it already say what
+      the game is, so alt text here would just be read out twice.
+
+      Set the matching subdomain up in that game's own repo (see README.md).
+    -->
+    <ul class="game-grid">
+
+      <li class="card card--peach">
+        <a class="card__link" href="https://horses.sillygame.studio">
+          <span class="card__thumb">
+            <img src="assets/games/horsing-around.png" alt="" width="1200" height="750" loading="lazy" decoding="async">
+            <span class="card__art" aria-hidden="true">🐴</span>
+          </span>
+          <div class="card__body">
+            <h3 class="card__title">Horsing Around</h3>
+            <p class="card__blurb">
+              a little rescue paddock. raising awareness of ARCH:
+              Andalusian Rescue Centre for Horses
+            </p>
+            <span class="card__cta">horses.sillygame.studio</span>
+          </div>
+        </a>
+      </li>
+
+      <li class="card card--sky">
+        <a class="card__link" href="https://robot.sillygame.studio">
+          <span class="card__thumb">
+            <img src="assets/games/most-likely.png" alt="" width="1200" height="750" loading="lazy" decoding="async">
+            <span class="card__art" aria-hidden="true">🎯</span>
+          </span>
+          <div class="card__body">
+            <h3 class="card__title">Most Likely</h3>
+            <p class="card__blurb">
+              a small game about large language models
+            </p>
+            <span class="card__cta">robot.sillygame.studio</span>
+          </div>
+        </a>
+      </li>
+
+      <li class="card card--empty">
+        <div class="card__link">
+          <span class="card__thumb">
+            <span class="card__art" aria-hidden="true">🌱</span>
+          </span>
+          <div class="card__body">
+            <h3 class="card__title">Something else</h3>
+            <p class="card__blurb">
+              Currently a half-finished idea in a notes app. Check back
+              at some point.
+            </p>
+            <span class="card__cta">soon-ish</span>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+  </main>
+
+  <footer class="colophon">
+    <p>Built and broken by hand. Hosted on GitHub Pages.</p>
+    <p class="colophon__links">
+      <a href="https://github.com/formerhermit">GitHub</a>
+    </p>
+  </footer>
+
+</body>
+</html>
